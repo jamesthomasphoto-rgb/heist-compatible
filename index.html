@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HEIST × COMPATIBLE APPS — Fusing incredible creative with incredible advertising.</title>
+<meta name="description" content="HEIST × COMPATIBLE APPS is one full-stack artist and brand growth house: we conceive, direct and produce the viral creative worlds, and we run the paid media engine that turns attention into streams, tickets and revenue. Fusing incredible creative with incredible advertising.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#050303">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='18.5' fill='%230b0605' stroke='%23e2352a' stroke-width='1.6'/%3E%3Cpath d='M9.5 11.5v17M19 11.5v9M9.5 20h9.5' stroke='%23efede4' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M30.5 13.2a8.4 8.4 0 1 0 0 13.6' stroke='%23f0a35e' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Overused Grotesk";src:url("./fonts/OverusedGrotesk-VF.woff2") format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Doto";src:url("./fonts/Doto-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Grotesk Fallback";src:local("Helvetica Neue"),local("Arial");size-adjust:97%;ascent-override:92%;descent-override:24%;line-gap-override:0%}
+:root{
+  --color-void:oklch(7% .02 272);
+  --color-abyss:oklch(12% .035 270);
+  --color-cobalt:oklch(35% .24 269);
+  --color-blue:oklch(58% .23 265);
+  --color-blue-soft:oklch(76% .11 258);
+  --color-ink:oklch(94.5% .012 95);
+  --color-mist:oklch(76% .015 265);
+  --color-faint:oklch(60% .02 265);
+  --color-hairline:oklch(100% 0 0 / .09);
+  --bg:#050303; --s1:#0b0605; --s2:#080b1f; --s3:#0e1330; --s4:#161e45;
+  --ln:rgba(255,255,255,.09); --ln2:rgba(255,255,255,.18); --hair:rgba(226,53,42,.32);
+  --tx:#efede4; --t2:#acb1bb; --t3:#7a808d;
+  --acc:#e2352a; --acc2:#f0a35e; --cobalt:#5c0d08; --accbg:rgba(226,53,42,.14);
+  --glass:linear-gradient(205deg,#090d24 0%,#050717 50%,#02030c 100%);
+  --glass2:radial-gradient(28rem circle at 85% 10%,rgba(92,13,8,.18),transparent 62%),linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,0) 60%),#0b0605;
+  --serif:"Overused Grotesk","Grotesk Fallback",ui-sans-serif,system-ui,sans-serif;
+  --sans:"Overused Grotesk","Grotesk Fallback",ui-sans-serif,system-ui,sans-serif;
+  --doto:Impact,"Haettenschweiler","Arial Narrow Bold","Arial Black",sans-serif; /* hx2115 Jay 12/21: a Heist look of its own, not Compatible's */
+  --mono:"Doto","SF Mono",ui-monospace,Menlo,monospace;
+  --r-card:24px; --r-tile:16px; --r-ctl:9999px;
+  --max:1320px;
+  --spring-soft:linear(0,.01,.04 2.6%,.161 6.6%,.816 19.2%,.972 23.4%,1.078 28.1%,1.106 32.2%,1.093 36.9%,1.014 50.1%,.996 59.5%,1);
+  --spring-snappy:linear(0,.031 1.8%,.281 6.5%,.813 14.9%,1.05 20.7%,1.114 24.6%,1.083 29.7%,1.006 39.2%,.99 46.3%,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+::selection{background:var(--accbg);color:var(--tx)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--acc);font-weight:500;display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--acc);opacity:.7}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.005em;margin:0;color:var(--tx)}
+h1{font-size:clamp(46px,7.2vw,96px);line-height:.98}
+h2{font-size:clamp(34px,4.4vw,58px);line-height:1.04}
+h3{font-size:24px;line-height:1.2}
+.lede{color:var(--t2);font-size:clamp(16px,1.35vw,19px);max-width:60ch}
+em.it{font-style:italic;color:var(--acc2)}
+.num{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--t3);font-variant-numeric:tabular-nums}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(5,3,3,.78);backdrop-filter:saturate(140%) blur(18px);-webkit-backdrop-filter:saturate(140%) blur(18px);border-bottom:1px solid var(--ln)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:24px;letter-spacing:.28em}
+.brand .mark{width:30px;height:30px;border-radius:50%;border:1px solid var(--acc);display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,#10173a,#0b0605 70%)}
+.brand .mark svg{width:16px;height:16px}
+.brand small{font-family:var(--sans);font-size:10px;letter-spacing:.2em;color:var(--t3);text-transform:uppercase;margin-left:2px}
+.links{display:flex;gap:28px;align-items:center}
+.links a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--t2);transition:color .2s}
+.links a:hover{color:var(--tx)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:44px;padding:0 20px;border-radius:var(--r-ctl);border:1px solid var(--ln2);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;cursor:pointer;transition:border-color .2s,background .2s,color .2s;background:transparent;color:var(--tx);font-family:var(--sans)}
+.btn:hover{border-color:var(--acc);color:var(--acc2)}
+.btn.primary{background:linear-gradient(180deg,var(--acc2),var(--acc));color:#050303;border-color:transparent}
+.btn.primary:hover{filter:brightness(1.06);color:#050303}
+.nav .btn{height:38px;padding:0 16px}
+.menu-toggle{display:none;background:none;border:1px solid var(--ln2);border-radius:var(--r-ctl);width:40px;height:38px;color:var(--tx);cursor:pointer}
+
+/* hero */
+.hero{position:relative;padding:120px 0 96px;border-bottom:1px solid var(--ln);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 520px at 78% 18%,rgba(226,53,42,.10),transparent 65%),radial-gradient(700px 500px at 8% 90%,rgba(255,255,255,.035),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:64px;align-items:end}
+.hero h1{margin:26px 0 28px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
+.hero-panel{border:1px solid var(--ln2);border-radius:var(--r-card);background:var(--glass);padding:26px;box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.hero-panel .hd{display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--ln);margin-bottom:6px}
+.hero-panel .hd span:first-child{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--t2)}
+.lane{display:grid;grid-template-columns:34px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--ln)}
+.lane:last-child{border-bottom:0;padding-bottom:4px}
+.lane .k{font-family:var(--mono);font-size:11px;color:var(--acc);padding-top:4px}
+.lane b{display:block;font-weight:500;font-size:15px}
+.lane span{color:var(--t3);font-size:13.5px}
+
+/* sections */
+section.block{padding:112px 0;border-bottom:1px solid var(--ln)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:56px}
+.sec-head h2{margin-top:20px}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 64px 1fr;gap:0;align-items:stretch}
+.side{border:1px solid var(--ln2);border-radius:var(--r-card);background:var(--glass2);padding:36px;display:flex;flex-direction:column}
+.side.heist{background:linear-gradient(180deg,rgba(226,53,42,.07),rgba(226,53,42,0) 45%),var(--glass2);border-color:rgba(226,53,42,.32)}
+.side .tag{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}
+.side .tag .role{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--t3)}
+.side h3{font-size:38px;letter-spacing:.04em}
+.side .who{color:var(--acc2);font-size:13px;letter-spacing:.06em;margin:6px 0 22px}
+.side p{color:var(--t2);margin:0 0 22px}
+.side ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--ln)}
+.side li{display:grid;grid-template-columns:30px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--ln);font-size:14.5px;color:var(--tx)}
+.side li span:first-child{font-family:var(--mono);font-size:11px;color:var(--t3);padding-top:3px}
+.join{display:grid;place-items:center;position:relative}
+.join::before{content:"";position:absolute;top:50%;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--acc),transparent)}
+.join b{position:relative;width:40px;height:40px;border-radius:50%;border:1px solid var(--acc);background:var(--bg);display:grid;place-items:center;font-family:var(--serif);font-size:22px;color:var(--acc2);font-weight:400}
+.funnel-bar{margin-top:28px;border:1px solid var(--ln2);border-radius:var(--r-tile);padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--s1)}
+.funnel-bar .lbl{font-family:var(--serif);font-size:28px;letter-spacing:.06em}
+.funnel-bar p{margin:0;color:var(--t2);font-size:14.5px;max-width:70ch}
+.funnel-bar .lbl em{font-style:italic;color:var(--acc2)}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--ln);border-radius:var(--r-card);background:var(--glass2);padding:28px;transition:border-color .25s,transform .25s;min-height:250px;display:flex;flex-direction:column}
+.card:hover{border-color:rgba(226,53,42,.4)}
+.card .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:auto;padding-bottom:40px}
+.icon{width:38px;height:38px;border-radius:var(--r-tile);border:1px solid var(--ln2);display:grid;place-items:center;color:var(--acc2);background:var(--s1)}
+.icon svg{width:18px;height:18px}
+.card h3{font-size:25px;margin-bottom:10px}
+.card p{margin:0;color:var(--t2);font-size:14.5px}
+.voice{margin-top:28px;border-left:1px solid var(--acc);padding:6px 0 6px 22px;font-family:var(--serif);font-style:italic;font-size:26px;color:var(--tx);line-height:1.3}
+
+/* funnel */
+.funnel-title{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+.funnel-title .badge{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#050303;background:linear-gradient(180deg,var(--acc2),var(--acc));padding:6px 10px;border-radius:var(--r-ctl);font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;position:relative}
+.step{border:1px solid var(--ln);border-radius:var(--r-card);background:var(--glass2);padding:24px 22px 26px;position:relative;display:flex;flex-direction:column;min-height:290px}
+.step.paid{border-color:rgba(226,53,42,.38);background:linear-gradient(180deg,rgba(226,53,42,.08),rgba(226,53,42,0) 50%),var(--glass2)}
+.step .n{font-family:var(--serif);font-size:44px;line-height:1;color:var(--acc);font-variant-numeric:tabular-nums;margin-bottom:26px}
+.step .own{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--t3);margin-bottom:8px}
+.step h3{font-size:23px;margin-bottom:10px}
+.step p{margin:0;color:var(--t2);font-size:14px}
+.step .arrow{position:absolute;right:-13px;top:34px;width:14px;height:14px;z-index:2}
+.step .arrow::before{content:"";position:absolute;left:0;right:0;top:6px;height:1px;background:var(--acc);opacity:.6}
+.loop{margin-top:18px;border:1px dashed rgba(226,53,42,.35);border-radius:var(--r-tile);padding:16px 22px;display:flex;gap:16px;align-items:center;color:var(--t2);font-size:14px}
+.loop svg{flex:none;width:20px;height:20px;color:var(--acc2)}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.person{border:1px solid var(--ln);border-radius:var(--r-card);background:var(--glass2);overflow:hidden;display:flex;flex-direction:column}
+.person .portrait{aspect-ratio:4/3;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#1c1f23,#0b0605 75%);border-bottom:1px solid var(--ln);position:relative}
+.person .portrait::after{content:"";position:absolute;inset:14px;border:1px solid var(--ln);border-radius:var(--r-tile);pointer-events:none}
+.person .mono{font-family:var(--serif);font-size:64px;color:var(--acc2);letter-spacing:.08em;opacity:.9}
+.person .body{padding:26px 28px 30px}
+.person .role{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.person h3{font-size:28px;margin-bottom:12px}
+.person p{margin:0;color:var(--t2);font-size:14.5px}
+
+/* apply */
+.apply{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+.apply .aside ul{list-style:none;padding:0;margin:30px 0 0;border-top:1px solid var(--ln)}
+.apply .aside li{padding:14px 0;border-bottom:1px solid var(--ln);display:grid;grid-template-columns:34px 1fr;gap:10px;color:var(--t2);font-size:14.5px}
+.apply .aside li span:first-child{font-family:var(--mono);font-size:11px;color:var(--acc);padding-top:3px}
+form.roster{border:1px solid var(--ln2);border-radius:var(--r-card);background:var(--glass);padding:34px;box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--t2)}
+input,select,textarea{width:100%;background:rgba(5,3,3,.55);border:1px solid var(--ln2);border-radius:var(--r-ctl);color:var(--tx);font:inherit;font-size:15px;padding:12px 14px;outline:none;transition:border-color .2s,box-shadow .2s}
+textarea{min-height:120px;resize:vertical}
+select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--t2) 50%),linear-gradient(135deg,var(--t2) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+input:focus,select:focus,textarea:focus{border-color:var(--acc);box-shadow:0 0 0 3px var(--accbg)}
+.checks{display:flex;flex-wrap:wrap;gap:8px}
+.checks label{letter-spacing:.04em;text-transform:none;font-size:13.5px;color:var(--tx);border:1px solid var(--ln2);border-radius:var(--r-ctl);padding:8px 12px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.checks input{width:14px;height:14px;accent-color:var(--acc);padding:0}
+.form-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:24px;flex-wrap:wrap}
+.form-foot .note{font-size:12.5px;color:var(--t3);max-width:44ch}
+.summary{display:none;margin-top:22px;border:1px solid rgba(226,53,42,.35);border-radius:var(--r-tile);padding:20px 22px;background:var(--accbg)}
+.summary.show{display:block}
+.summary h4{margin:0 0 8px;font-family:var(--serif);font-weight:500;font-size:22px}
+.summary p{margin:0 0 12px;color:var(--t2);font-size:14px}
+.summary pre{white-space:pre-wrap;word-break:break-word;margin:0 0 14px;font-family:var(--mono);font-size:12.5px;color:var(--tx);background:rgba(5,3,3,.5);border:1px solid var(--ln);border-radius:var(--r-ctl);padding:14px}
+.err{color:#ff6b81;font-size:12px;display:none}
+.field.invalid .err{display:block}
+.field.invalid input,.field.invalid select{border-color:#ff6b81}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}
+.faq details{border-bottom:1px solid var(--ln);padding:20px 0}
+.faq details:first-child{border-top:1px solid var(--ln)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:var(--serif);font-size:23px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--acc);font-family:var(--sans);font-size:20px}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--t2);margin:12px 0 0;max-width:64ch}
+
+footer{padding:48px 0 40px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer .fine{color:var(--t3);font-size:12.5px}
+footer .fl{display:flex;gap:22px;flex-wrap:wrap;row-gap:10px}
+footer .fl a{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--t2)}
+
+/* creative proof (Death Row AI) */
+.proof-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.stat{border:1px solid var(--ln);border-radius:var(--r-tile);background:var(--s1);padding:22px 22px 20px}
+.stat b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(30px,3.2vw,44px);line-height:1;color:var(--tx);font-variant-numeric:tabular-nums;letter-spacing:.005em}
+.stat span{display:block;margin-top:10px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--t3)}
+.proof-src{color:var(--t3);font-size:12.5px;margin:0 0 40px}
+.proof-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px}
+.plist{border:1px solid var(--ln);border-radius:var(--r-card);background:var(--glass2);padding:28px 28px 12px}
+.plist .ph{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--ln)}
+.plist .ph h3{font-size:27px}
+.plist .ph .num{white-space:nowrap}
+.plist ol{list-style:none;margin:0;padding:0}
+.plist li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--ln)}
+.plist li:last-child{border-bottom:0}
+.plist li .k{font-family:var(--mono);font-size:11px;color:var(--acc)}
+.plist li .t{font-family:var(--serif);font-size:22px;color:var(--tx);line-height:1.15}
+.plist li .t small{display:block;font-family:var(--sans);font-size:12.5px;color:var(--t3);margin-top:3px}
+.plist li .v{font-family:var(--mono);font-size:12.5px;color:var(--t2);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.plist li .v b{display:block;color:var(--acc2);font-weight:500;font-size:14px}
+.caps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.cap{border:1px solid var(--ln);border-radius:var(--r-card);background:var(--glass2);padding:26px 26px 28px}
+.cap .num{display:block;margin-bottom:18px}
+.cap h3{font-size:24px;margin-bottom:10px}
+.cap p{margin:0;color:var(--t2);font-size:14.5px}
+.credit{margin-top:28px;border:1px solid rgba(226,53,42,.32);border-radius:var(--r-tile);background:linear-gradient(180deg,rgba(226,53,42,.07),rgba(226,53,42,0) 60%),var(--s1);padding:22px 26px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center}
+.credit .mono{font-family:var(--serif);font-size:34px;color:var(--acc2);letter-spacing:.06em}
+.credit p{margin:0;color:var(--t2);font-size:14.5px}
+.credit p strong{color:var(--tx);font-weight:500}
+@media (max-width:1024px){.proof-grid{grid-template-columns:1fr}.caps{grid-template-columns:1fr}}
+@media (max-width:820px){.proof-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.plist{padding:22px 20px 8px}.plist li{grid-template-columns:28px minmax(0,1fr)}.plist li .v{grid-column:2;text-align:left}.plist li .v b{display:inline;margin-right:8px}.credit{grid-template-columns:1fr;gap:8px}}
+
+
+/* v3: Death Row AI foundation */
+.hero3{padding:84px 0 80px}
+.hero3 .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:56px}
+.hero3 h1{font-size:clamp(44px,6vw,84px);margin:24px 0 24px}
+.hero-stats{display:flex;gap:0;margin-top:30px;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.hero-stats div{flex:1;padding:16px 18px 14px;border-right:1px solid var(--ln)}
+.hero-stats div:first-child{padding-left:0}
+.hero-stats div:last-child{border-right:0}
+.hero-stats b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(28px,3vw,40px);line-height:1;font-variant-numeric:tabular-nums}
+.hero-stats span{display:block;margin-top:8px;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--t3)}
+.hero-src{margin:10px 0 0;font-size:12px;color:var(--t3)}
+.hero3 .cta{margin-top:28px}
+.stage{position:relative;aspect-ratio:1/1;max-height:640px;border:1px solid var(--ln2);border-radius:var(--r-card);overflow:hidden;background:radial-gradient(circle at 50% 45%,#080b1f 0%,#02030c 55%,#050303 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.05);cursor:grab;touch-action:pan-y}
+.stage.drag{cursor:grabbing}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.stage::after{content:"";position:absolute;inset:12px;border:1px solid var(--ln);border-radius:var(--r-tile);pointer-events:none}
+.hud{position:absolute;z-index:2;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--t3);pointer-events:none;font-variant-numeric:tabular-nums}
+.hud b{display:block;color:var(--acc2);font-weight:500;font-size:12px;margin-top:2px}
+.hud-tl{top:26px;left:28px}.hud-tr{top:26px;right:28px;text-align:right}
+.hud-bl{bottom:26px;left:28px;display:flex;gap:22px}.hud-br{bottom:26px;right:28px;display:flex;gap:22px;text-align:right}
+.hud-hint{left:0;right:0;bottom:60px;text-align:center;letter-spacing:.16em}
+.stage-reset{position:absolute;z-index:3;top:50%;right:22px;transform:translateY(-50%);writing-mode:vertical-rl;background:rgba(5,3,3,.5);border:1px solid var(--ln2);border-radius:var(--r-ctl);color:var(--t2);font:500 10px var(--mono);letter-spacing:.16em;text-transform:uppercase;padding:10px 6px;cursor:pointer}
+.stage-reset:hover{border-color:var(--acc);color:var(--acc2)}
+.dr-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:16px}
+.dr-card{border:1px solid var(--ln);border-radius:var(--r-card);background:var(--glass2);padding:28px;display:flex;flex-direction:column;min-height:230px;transition:border-color .25s}
+.dr-card:hover{border-color:rgba(226,53,42,.45)}
+.dr-card h3{font-size:28px;margin:auto 0 10px;padding-top:36px}
+.dr-card p{margin:0 0 18px;color:var(--t2);font-size:14.5px}
+.dr-card .go{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc2)}
+.showcase{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.feature .frame{position:relative;aspect-ratio:16/10;border:1px solid var(--ln2);border-radius:var(--r-card);overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#0d122d 0%,#050717 55%,#050303 100%)}
+.frame-art{position:absolute;inset:0;display:grid;place-items:center;background:repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0 1px,transparent 1px 4px)}
+.play{width:64px;height:64px;border-radius:50%;border:1px solid rgba(226,53,42,.6);display:grid;place-items:center;color:var(--acc2);background:rgba(5,3,3,.45);backdrop-filter:blur(6px)}
+.play svg{width:22px;height:22px;margin-left:3px}
+.frame-tag,.frame-dur{position:absolute;top:18px;z-index:2;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--t2);border:1px solid var(--ln2);border-radius:var(--r-ctl);padding:5px 9px;background:rgba(5,3,3,.5)}
+.frame-tag{left:18px}.frame-dur{right:18px;color:var(--acc2)}
+.frame-cap{position:absolute;left:0;right:0;bottom:0;padding:60px 24px 22px;background:linear-gradient(transparent,rgba(5,3,3,.88));z-index:2}
+.frame-cap h3{font-size:34px;margin:6px 0 4px}
+.frame-cap p{margin:0;color:var(--t2);font-size:14px;font-variant-numeric:tabular-nums}
+.frame-note{margin:12px 2px 0;color:var(--t3);font-size:12px}
+.picker{border:1px solid var(--ln);border-radius:var(--r-card);background:var(--glass2);padding:8px;display:flex;flex-direction:column}
+.picker button{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;background:transparent;border:1px solid transparent;border-radius:var(--r-tile);padding:12px 14px;color:var(--tx);cursor:pointer;font:inherit;transition:background .2s,border-color .2s}
+.picker button+button{border-top:1px solid var(--ln);border-radius:0}
+.picker button:hover{background:rgba(255,255,255,.03)}
+.picker button.on{background:var(--accbg);border-color:rgba(226,53,42,.4);border-radius:var(--r-tile)}
+.picker .k{font-family:var(--mono);font-size:11px;color:var(--acc)}
+.picker .t{font-family:var(--serif);font-size:22px;line-height:1.1}
+.picker .t small{display:block;font-family:var(--sans);font-size:12px;color:var(--t3);margin-top:3px}
+.picker .v{font-family:var(--mono);font-size:12px;color:var(--t2);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.picker .v b{display:block;color:var(--acc2);font-weight:500;font-size:13.5px}
+.vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.vid{border:1px solid var(--ln);border-radius:var(--r-card);background:var(--glass2);padding:12px 12px 22px;transition:border-color .25s}
+.vid:hover{border-color:rgba(226,53,42,.45)}
+.vid-art{position:relative;aspect-ratio:16/10;border-radius:var(--r-tile);border:1px solid var(--ln);display:grid;place-items:center;background:radial-gradient(ellipse at 50% 40%,#0d122d,#02030c 75%);margin-bottom:18px;overflow:hidden}
+.vid-art .play{width:48px;height:48px}.vid-art .play svg{width:18px;height:18px}
+.vid-dur{position:absolute;right:10px;bottom:10px;font-family:var(--mono);font-size:11px;color:var(--acc2);border:1px solid var(--ln2);border-radius:var(--r-ctl);padding:3px 7px;background:rgba(5,3,3,.55)}
+.vid .num,.vid h3,.vid p{margin-left:12px;margin-right:12px}
+.vid h3{font-size:24px;margin-top:6px;margin-bottom:6px}
+.vid p{margin-top:0;margin-bottom:0;color:var(--t3);font-size:13px}
+.fit{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px}
+.fit-stage{position:relative;aspect-ratio:4/3;border:1px solid var(--ln2);border-radius:var(--r-card);overflow:hidden;background:radial-gradient(circle at 50% 40%,#080b1f,#050303 75%)}
+.fit-stage::after{content:"";position:absolute;inset:12px;border:1px solid var(--ln);border-radius:var(--r-tile);pointer-events:none}
+.fit-stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.fit-menu{display:flex;flex-direction:column;gap:10px}
+.fit-menu button{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:center;text-align:left;border:1px solid var(--ln);border-radius:var(--r-tile);background:var(--glass2);padding:16px 18px;color:var(--tx);cursor:pointer;font:inherit;transition:border-color .2s,background .2s}
+.fit-menu button:hover{border-color:var(--ln2)}
+.fit-menu button.on{border-color:rgba(226,53,42,.55);background:linear-gradient(180deg,rgba(226,53,42,.1),rgba(226,53,42,0) 70%),var(--glass2)}
+.fit-menu .k{font-family:var(--mono);font-size:11px;color:var(--acc)}
+.fit-menu .t{font-family:var(--serif);font-size:23px;line-height:1.1}
+.fit-menu .t small{display:block;font-family:var(--sans);font-size:12.5px;color:var(--t3);margin-top:3px}
+.fit-note{margin:6px 2px 0;color:var(--t3);font-size:12px}
+@media (max-width:1024px){
+  .hero3 .wrap{grid-template-columns:1fr}
+  .stage{max-width:620px;width:100%;margin:0 auto}
+  .showcase,.fit{grid-template-columns:1fr}
+  .vids{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:820px){.dr-cards{grid-template-columns:1fr}}
+@media (max-width:560px){
+  .vids{grid-template-columns:1fr}
+  .hero-stats div{padding:14px 10px}
+  .hud-hint{display:none}
+  .picker button{grid-template-columns:26px minmax(0,1fr)}.picker .v{grid-column:2;text-align:left}.picker .v b{display:inline;margin-right:8px}
+  .hud-bl,.hud-br{gap:14px}
+}
+
+
+.links{gap:22px}
+.links a{white-space:nowrap}
+.brand{white-space:nowrap}
+.brand small{white-space:nowrap}
+@media (max-width:1240px){.brand small{display:none}.links{gap:18px}}
+@media (max-width:960px){
+  .links{display:none}
+  .links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:18px;padding:22px 20px;background:var(--s1);border-bottom:1px solid var(--ln)}
+  .menu-toggle{display:grid;place-items:center}
+  .nav .btn{display:none}
+}
+
+
+.nav .wrap{max-width:1360px}
+.links a{letter-spacing:.12em}
+@media (max-width:1320px){.links a[href="#system"],.links a[href="#faq"]{display:none}}
+@media (max-width:1360px){.links{gap:14px}.links a{font-size:11px;letter-spacing:.1em}.nav .nav-cta{padding:0 12px;font-size:11px}}
+
+
+.nav .nav-cta{flex:none;white-space:nowrap}
+.brand,.links{flex:none}
+
+
+.links{gap:18px}
+.links a{font-size:11.5px;letter-spacing:.11em}
+.nav .nav-cta{height:36px;padding:0 14px;font-size:11px}
+@media (max-width:1320px){.links{gap:16px}}
+
+
+@media (max-width:1060px){
+  .links{display:none}
+  .links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:18px;padding:22px 20px;background:var(--s1);border-bottom:1px solid var(--ln)}
+  .links.open a[href="#team"],.links.open a[href="#faq"]{display:block}
+  .menu-toggle{display:grid;place-items:center}
+  .nav .btn{display:none}
+}
+
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:1024px){
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .step .arrow{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:48px}
+}
+@media (max-width:820px){
+  .wrap{padding:0 20px}
+  .links{display:none}
+  .links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:18px;padding:22px 20px;background:var(--s1);border-bottom:1px solid var(--ln)}
+  .menu-toggle{display:grid;place-items:center}
+  .nav .btn{display:none}
+  section.block{padding:80px 0}
+  .hero{padding:80px 0 64px}
+  .sec-head,.apply,.faq{grid-template-columns:1fr;gap:28px}
+  .split{grid-template-columns:1fr}
+  .join{height:64px}
+  .join::before{top:0;bottom:0;left:50%;right:auto;width:1px;height:auto;background:linear-gradient(180deg,transparent,var(--acc),transparent)}
+  .pillars,.team{grid-template-columns:1fr}
+  .funnel-bar{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:560px){
+  .steps{grid-template-columns:1fr}
+  .fields{grid-template-columns:1fr}
+  form.roster,.side{padding:24px}
+  .brand small{display:none}
+}
+
+/* =====================================================================
+   COMPATIBLE LA DESIGN SYSTEM OVERLAY (compatible.la)
+   Void #050303 · Abyss #0b0605 · Cobalt #5c0d08 · Blue #e2352a · Ice #f0a35e
+   Overused Grotesk (800 display) + Doto (900 dot-matrix labels & CTAs)
+   ===================================================================== */
+html{background-color:var(--bg);color-scheme:dark}
+body{background-color:var(--bg);color:var(--tx);font-family:var(--sans);font-weight:400;overflow-x:clip}
+::selection{background:var(--acc);color:var(--tx)}
+
+/* Display Typography — Overused Grotesk Extrabold */
+h1,h2,h3,.stat b,.hero-stats b,.plist li .t,.faq summary,.credit .mono,.frame-cap h3{
+  font-family:var(--sans);
+  font-weight:800;
+  letter-spacing:-.03em;
+  color:var(--tx);
+}
+h1{font-size:clamp(2.6rem,1.1rem + 4.8vw,5.4rem);line-height:.92;letter-spacing:-.045em}
+h2{font-size:clamp(1.9rem,.9rem + 3.2vw,3.9rem);line-height:.96;letter-spacing:-.025em}
+h3{font-size:clamp(1.25rem,1rem + .8vw,1.65rem);line-height:1.1;letter-spacing:-.015em}
+
+/* Signature Compatible LA Electric Blue Gradient Accent */
+em.it{
+  font-style:normal;
+  color:transparent;
+  background:linear-gradient(98deg,#b3261e 4%,oklch(62% .22 262) 45%,#f4c08a 96%);
+  -webkit-background-clip:text;
+  background-clip:text;
+}
+
+/* Doto Dot-Matrix Stencil Labels */
+.eyebrow,.num,.stat span,.hero-stats span,.hud,.frame-tag,.frame-dur,.dr-card .go,footer .fl a,.brand small{
+  font-family:var(--doto);
+  font-weight:900;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  -webkit-text-stroke:.3px currentColor;
+}
+.eyebrow{
+  font-size:.76rem;
+  color:var(--acc2);
+  gap:10px;
+}
+.eyebrow::before{
+  width:8px;height:8px;border-radius:9999px;
+  background:var(--acc);
+  box-shadow:0 0 14px rgba(226,53,42,.85);
+  opacity:1;
+}
+.num{font-size:.74rem;color:var(--t2)}
+.lede{color:var(--t2);line-height:1.625}
+
+/* Floating Translucent Pill Navbar (compatible.la .nav-shell) */
+.nav{
+  position:sticky;top:14px;z-index:50;
+  background:transparent;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;
+  padding:0 20px;margin-top:14px;
+}
+.nav .wrap{
+  max-width:1320px;width:100%;height:60px;padding:0 14px 0 20px;
+  border-radius:9999px;corner-shape:squircle;
+  background:rgba(5,3,3,.84);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border:1px solid rgba(255,255,255,.12);
+  box-shadow:0 12px 40px rgba(0,0,0,.55),0 0 0 1px rgba(226,53,42,.08);
+  gap:12px;overflow:hidden;
+}
+.brand{
+  font-family:var(--sans);font-weight:800;font-size:1.05rem;
+  letter-spacing:-.02em;text-transform:uppercase;gap:10px;
+}
+.brand .mark{
+  width:28px;height:28px;border-radius:9999px;
+  border:1px solid rgba(240,163,94,.55);
+  background:radial-gradient(circle at 35% 28%,rgba(226,53,42,.35),#0b0605 75%);
+  box-shadow:0 0 18px rgba(226,53,42,.35);
+}
+.brand{flex-shrink:0}
+.brand small{font-size:.62rem;letter-spacing:.12em;color:var(--t2);margin-left:2px;white-space:nowrap}
+.links{gap:2px;flex:1;justify-content:center;min-width:0}
+.links a{
+  font-family:var(--doto);font-weight:900;font-size:.68rem;
+  letter-spacing:.11em;text-transform:uppercase;color:var(--t2);
+  -webkit-text-stroke:.26px currentColor;
+  padding:7px 8px;border-radius:9999px;white-space:nowrap;
+  border:1px solid transparent;
+  transition:color .2s ease,background-color .2s ease,border-color .2s ease;
+}
+.nav .btn{white-space:nowrap;flex-shrink:0;min-height:38px;padding:.5rem 1.05rem;font-size:.68rem;letter-spacing:.1em}
+.links a:hover{
+  color:var(--tx);
+  background:rgba(226,53,42,.12);
+  border-color:rgba(226,53,42,.32);
+}
+
+/* Compatible LA Squircle Pill Buttons (.btn / .btn-fill / .btn-ghost) */
+.btn{
+  min-height:46px;height:auto;padding:.72rem 1.45rem;
+  border-radius:9999px;corner-shape:squircle;
+  font-family:var(--doto);font-weight:900;font-size:.78rem;
+  letter-spacing:.12em;text-transform:uppercase;
+  -webkit-text-stroke:.32px currentColor;
+  border:1px solid rgba(255,255,255,.24);
+  background:rgba(11,6,5,.55);color:var(--tx);
+  transition:background-color .2s ease,color .2s ease,border-color .2s ease,box-shadow .25s ease,transform .35s var(--spring-snappy);
+}
+.btn:hover{
+  border-color:var(--acc);color:var(--acc2);
+  box-shadow:0 0 24px rgba(226,53,42,.28);
+}
+.btn:active{transform:scale(.97)}
+.btn.primary{
+  background:var(--tx);color:var(--bg);border-color:transparent;
+}
+.btn.primary:hover{
+  background:var(--acc2);color:var(--bg);filter:none;
+  box-shadow:0 0 32px rgba(226,53,42,.48);
+}
+.nav .btn{min-height:38px;padding:.52rem 1.15rem;font-size:.72rem}
+.menu-toggle{border-radius:9999px;corner-shape:squircle;border-color:rgba(255,255,255,.2)}
+
+/* Hero & Atmospheric Cobalt Glow Fields (.glow-field) */
+.hero,.hero3{
+  background:
+    radial-gradient(58rem 40rem at 78% 16%,rgba(92,13,8,.46),transparent 70%),
+    radial-gradient(44rem 30rem at 12% 86%,rgba(226,53,42,.15),transparent 70%),
+    var(--bg);
+  border-bottom:1px solid var(--ln);
+}
+.hero3{padding:72px 0 88px}
+.hero-stats{border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.hero-stats b{font-size:clamp(1.85rem,2.8vw,2.65rem);letter-spacing:-.03em}
+.hero-stats span{font-size:.68rem;color:var(--t2)}
+
+/* 3D Particle Stage — Compatible LA Blue Hologram Shell */
+.stage{
+  border-radius:24px;corner-shape:squircle;
+  border:1px solid rgba(226,53,42,.35);
+  background:
+    radial-gradient(circle at 50% 42%,rgba(92,13,8,.38) 0%,rgba(11,6,5,.92) 56%,#050303 100%);
+  box-shadow:inset 0 0 60px rgba(226,53,42,.09),0 0 60px rgba(92,13,8,.22);
+}
+.stage::after{border-radius:16px;border-color:rgba(255,255,255,.08)}
+.hud{font-size:.66rem;letter-spacing:.16em;color:var(--t2)}
+.hud b{font-family:var(--doto);color:var(--acc2);font-weight:900;font-size:.74rem}
+.stage-reset{
+  border-radius:9999px;corner-shape:squircle;
+  background:rgba(5,3,3,.75);border-color:rgba(255,255,255,.18);
+  font-family:var(--doto);font-weight:900;
+}
+
+/* Section Frame & Bento Cards */
+section.block{border-bottom:1px solid var(--ln)}
+.stat,.plist,.cap,.dr-card,.credit,.feature .frame,.fit-stage,.panel,.card,.tier,.step,.fcol,.form,.summary,.picker button,.mv,.vgrid article{
+  border-radius:24px;corner-shape:squircle;
+  border-color:var(--ln);
+}
+.stat{
+  background:var(--s1);
+  transition:background-color .3s ease,border-color .3s ease,box-shadow .35s ease;
+}
+.stat:hover,.dr-card:hover,.cap:hover,.plist:hover{
+  background:var(--s2);
+  border-color:rgba(226,53,42,.42);
+  box-shadow:inset 0 0 48px rgba(226,53,42,.06),0 0 36px rgba(226,53,42,.12);
+}
+.credit{
+  border:1px solid rgba(226,53,42,.42);
+  background:radial-gradient(36rem circle at 10% 50%,rgba(92,13,8,.28),transparent 65%),var(--s1);
+  box-shadow:inset 0 0 60px rgba(226,53,42,.07),0 0 48px rgba(226,53,42,.1);
+}
+.play{
+  border:1px solid rgba(240,163,94,.55);
+  background:rgba(11,6,5,.68);
+  box-shadow:0 0 28px rgba(226,53,42,.35);
+}
+.frame-tag,.frame-dur{
+  border-radius:9999px;
+  background:rgba(5,3,3,.75);
+  border-color:rgba(255,255,255,.16);
+  font-size:.66rem;
+}
+
+/* Apply / Contact Section Glow Field */
+#apply{
+  background:
+    radial-gradient(52rem 36rem at 82% 80%,rgba(92,13,8,.36),transparent 70%),
+    radial-gradient(38rem 28rem at 14% 20%,rgba(226,53,42,.12),transparent 70%),
+    var(--bg);
+}
+
+/* Inputs & Selects */
+input,select,textarea{
+  background:var(--s1) !important;
+  border-color:rgba(255,255,255,.14) !important;
+  border-radius:14px !important;
+  color:var(--tx) !important;
+  font-family:var(--sans) !important;
+}
+input:focus,select:focus,textarea:focus{
+  border-color:var(--acc) !important;
+  box-shadow:0 0 0 3px rgba(226,53,42,.22) !important;
+  outline:none !important;
+}
+
+/* Footer */
+footer{border-top:1px solid var(--ln);background:var(--bg)}
+footer .fine{font-family:var(--doto);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--t3)}
+footer .fl a{font-size:.72rem;color:var(--t2);transition:color .2s}
+footer .fl a:hover{color:var(--acc2)}
+
+/* Responsive Nav Pill Polish */
+@media (max-width:1180px){
+  .brand small{display:none}
+  .links a{padding:8px 8px;font-size:.68rem;letter-spacing:.12em}
+}
+@media (max-width:960px){
+  .nav{padding:0 12px;top:10px}
+  .nav .wrap{padding:0 14px;height:56px}
+  .links{
+    background:rgba(5,3,3,.96) !important;
+    border-color:rgba(255,255,255,.14) !important;
+    border-radius:20px !important;
+  }
+}
+
+/* founders — Compatible LA style, bottom of page */
+.founders{position:relative;overflow:hidden}
+.founders::before{content:"";position:absolute;left:50%;bottom:-40%;width:80rem;height:50rem;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(92,13,8,.28),transparent 70%);pointer-events:none}
+.founders .wrap{position:relative}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--ln);border:1px solid var(--ln);border-radius:var(--r-card);overflow:hidden}
+.fcard{background:var(--glass2);display:flex;flex-direction:column;min-width:0}
+.fphoto{position:relative;aspect-ratio:4/5;overflow:hidden;background:#0b0605}
+.fphoto img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;display:block;filter:grayscale(1) contrast(1.06) brightness(.92);transition:filter .6s ease,transform .8s ease}
+.fcard:hover .fphoto img{filter:grayscale(.25) contrast(1.04);transform:scale(1.02)}
+.fphoto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,3,3,0) 55%,rgba(11,6,5,.85) 100%),radial-gradient(120% 80% at 50% 0%,rgba(226,53,42,.10),transparent 60%);pointer-events:none}
+.fnum{position:absolute;top:18px;left:20px;z-index:2;font-family:var(--doto);font-weight:900;font-size:13px;letter-spacing:.18em;color:var(--acc2)}
+.fph{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(60% 50% at 50% 38%,rgba(92,13,8,.38),transparent 70%),linear-gradient(180deg,#060a22,#02030c)}
+.fph::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(240,163,94,.16) 1px,transparent 1.2px);background-size:14px 14px;-webkit-mask-image:radial-gradient(60% 60% at 50% 45%,#000,transparent 80%);mask-image:radial-gradient(60% 60% at 50% 45%,#000,transparent 80%)}
+.fph .mono{position:relative;font-family:var(--sans);font-weight:800;font-size:clamp(72px,9vw,128px);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px rgba(240,163,94,.75);line-height:1}
+.fph .drop{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:2;white-space:nowrap;font-family:var(--doto);font-weight:900;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--t2);border:1px dashed rgba(240,163,94,.4);border-radius:999px;padding:7px 14px;background:rgba(5,3,3,.5)}
+.fbody{padding:26px 28px 30px;border-top:1px solid var(--ln);display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.fbody h3{font-size:clamp(26px,2.6vw,36px);margin:0 0 10px;line-height:1}
+.frole{font-family:var(--doto);font-weight:900;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc2)}
+.fidx{font-family:var(--doto);font-weight:900;font-size:12px;letter-spacing:.18em;color:var(--t3);white-space:nowrap}
+.fpartner{margin-top:18px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 22px;border:1px solid var(--ln);border-radius:var(--r-tile);font-family:var(--doto);font-weight:900;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--t2)}
+.fpartner b{color:var(--tx);font-weight:900}
+@media (max-width:760px){.fbody{flex-direction:column;align-items:flex-start;gap:10px}.fidx{align-self:flex-end}.frole{white-space:nowrap;font-size:11px;letter-spacing:.16em}.fgrid{grid-template-columns:1fr}.fphoto{aspect-ratio:4/5}.fbody{padding:22px 22px 24px}}
+
+/* ===== HEIST × COMPATIBLE APPS fused entity ===== */
+.brand .mark.emblem{width:34px;height:34px;border:0;background:none;box-shadow:none;border-radius:0}
+.brand .mark.emblem svg{width:34px;height:34px}
+.brand .bx{font-style:normal;color:var(--acc2);font-weight:800;margin:0 1px}
+.hero3 h1{font-size:clamp(42px,5.2vw,76px);line-height:.94}
+.tagline-echo{margin:18px 0 0;font-weight:800;font-size:clamp(22px,2.4vw,34px);letter-spacing:-.025em;color:var(--tx)}
+.fusion{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:1px;background:var(--ln);border:1px solid var(--ln);border-radius:24px;overflow:hidden}
+.fcore{background:radial-gradient(30rem circle at 50% 50%,rgba(92,13,8,.34),transparent 70%),#0b0605;display:grid;place-items:center;padding:28px;min-width:0}
+.fuse-svg{width:100%;height:auto;max-width:560px}
+.svg-h{font-family:"Overused Grotesk",sans-serif;font-weight:800;font-size:24px;letter-spacing:-.02em;fill:#efede4}
+.svg-s{font-family:"Doto",monospace;font-weight:900;font-size:11px;letter-spacing:.18em;fill:#acb1bb}
+.svg-x{font-family:"Overused Grotesk",sans-serif;font-weight:800;font-size:40px;fill:#efede4}
+.fcols{display:grid;grid-template-rows:1fr 1fr;gap:1px;background:var(--ln);min-width:0}
+.fcol-u{background:var(--glass2);padding:32px 34px;min-width:0}
+.fcol-u .tag{margin-bottom:14px}
+.fcol-u h3{margin-bottom:16px;font-size:clamp(22px,2vw,28px)}
+.fcol-u ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--ln)}
+.fcol-u li{display:grid;grid-template-columns:30px 1fr;gap:10px;padding:11px 0;border-bottom:1px solid var(--ln);font-size:14.5px;color:var(--tx)}
+.fcol-u li span:first-child{font-family:var(--doto);font-weight:900;font-size:11px;color:var(--t3);padding-top:3px}
+.mult{margin-top:16px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;border:1px solid rgba(226,53,42,.42);border-radius:24px;padding:24px 30px;background:radial-gradient(36rem circle at 10% 50%,rgba(92,13,8,.28),transparent 65%),var(--s1)}
+.mult>div{display:flex;flex-direction:column;align-items:center;gap:4px}
+.mult b{font-size:56px;line-height:.9;font-weight:800;background:linear-gradient(98deg,#b3261e 4%,#5b86ff 45%,#f4c08a 96%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mult span{font-family:var(--doto);font-weight:900;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc2);white-space:nowrap}
+.mult p{margin:0;color:var(--t2);font-size:15.5px}
+.mult strong{color:var(--tx);font-weight:600}
+.paidgrid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.paidgrid .stat.flag{background:radial-gradient(24rem circle at 90% 10%,rgba(92,13,8,.34),transparent 65%),var(--s1);border-color:rgba(226,53,42,.42)}
+.paidgrid .stat b{font-weight:800;letter-spacing:-.03em}
+.paidgrid .stat span{font-family:var(--doto);font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+/* spotlights */
+.spot{position:relative;overflow:hidden}
+.spot::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(18rem circle at var(--mx,50%) var(--my,50%),rgba(226,53,42,.20),transparent 60%)}
+.spot:hover::before{opacity:1}
+/* growth loop diagram */
+.loopdiag{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--ln);border:1px solid var(--ln);border-radius:24px;overflow:hidden;margin-bottom:16px}
+.lnode{position:relative;background:var(--s1);padding:24px 20px 22px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.lnode.org{background:linear-gradient(180deg,rgba(239,237,228,.035),transparent 70%),var(--s1)}
+.lnode.paid{background:linear-gradient(180deg,rgba(226,53,42,.14),transparent 75%),var(--s1)}
+.lnode.back{background:radial-gradient(18rem circle at 50% 0%,rgba(92,13,8,.45),transparent 70%),var(--s2)}
+.lnode .n{font-family:var(--doto);font-weight:900;font-size:12px;letter-spacing:.18em;color:var(--acc2)}
+.lnode b{font-weight:800;font-size:18px;letter-spacing:-.02em;line-height:1.15}
+.lnode small{color:var(--t2);font-size:13px}
+.lnode:not(:last-child)::after{content:"→";position:absolute;right:-9px;top:50%;transform:translateY(-50%);z-index:2;width:18px;height:18px;border-radius:50%;background:#050303;border:1px solid rgba(226,53,42,.5);color:var(--acc2);font-size:11px;display:grid;place-items:center}
+.loopsteps{margin-top:0}
+.step .own{font-family:var(--doto);font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+/* reach marquee + bento */
+.reach{padding-top:0!important}
+.marquee{overflow:hidden;border-bottom:1px solid var(--ln);padding:26px 0;margin-bottom:104px;background:linear-gradient(90deg,#050303,rgba(92,13,8,.14),#050303);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq-track{display:flex;align-items:center;gap:34px;width:max-content;animation:mq 48s linear infinite}
+.mq-item{font-weight:800;font-size:clamp(30px,3.6vw,52px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.2px rgba(239,237,228,.55);white-space:nowrap;text-transform:uppercase}
+.mq-item.star{color:var(--tx);-webkit-text-stroke:0}
+.mq-x{font-family:var(--doto);font-weight:900;font-size:22px;color:var(--acc)}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mq-track{animation:none}}
+.rgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--ln);border:1px solid var(--ln);border-radius:24px;overflow:hidden;margin-bottom:16px}
+.rcard{position:relative;background:var(--glass2);padding:26px 24px 24px;min-height:170px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-width:0;transition:background-color .3s}
+.rcard .num{position:absolute;top:20px;left:24px}
+.rcard h3{font-size:clamp(22px,2vw,30px);text-transform:uppercase}
+.rcard p{margin:0;font-family:var(--doto);font-weight:900;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--t2)}
+.rcard.rstar{grid-column:span 2;background:radial-gradient(30rem circle at 85% 15%,rgba(92,13,8,.42),transparent 65%),var(--s1)}
+.rcard.rstar h3{font-size:clamp(34px,3.6vw,54px)}
+.rcard.rstar p{color:var(--acc2)}
+.rcard:hover{background-color:var(--s2)}
+.hud-hint{bottom:auto!important;top:76px!important}
+.hero3{padding-top:48px;padding-bottom:64px}
+.hero3 h1{font-size:clamp(40px,4.6vw,66px)}
+.hero-stats{margin-top:24px}
+/* closing */
+.closing{text-align:center;background:radial-gradient(56rem 36rem at 50% 110%,rgba(92,13,8,.5),transparent 70%),var(--bg)}
+.closing .wrap{display:flex;flex-direction:column;align-items:center}
+.closing .eyebrow::before{display:none}
+.closing-h{font-size:clamp(40px,6.4vw,92px)!important;line-height:.94;margin:24px 0 26px;letter-spacing:-.045em}
+.closing .lede{text-align:center}
+.closing .cta{margin-top:34px}
+@media (max-width:1024px){.fusion{grid-template-columns:1fr}.loopdiag{grid-template-columns:repeat(3,minmax(0,1fr))}.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.paidgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media (max-width:820px){.marquee{margin-bottom:72px}}
+@media (max-width:560px){.loopdiag{grid-template-columns:1fr 1fr}.lnode::after{display:none!important}.rgrid{grid-template-columns:1fr}.rcard.rstar{grid-column:span 1}.paidgrid{grid-template-columns:1fr!important}.mult{grid-template-columns:1fr;gap:12px;padding:22px}.hero3 h1{font-size:clamp(38px,10.5vw,52px)}.fcol-u{padding:26px 22px}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="HEIST × COMPATIBLE APPS home">
+      <span class="mark emblem" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#f4c08a"/><stop offset=".5" stop-color="#e2352a"/><stop offset="1" stop-color="#b3261e"/></linearGradient></defs><circle cx="20" cy="20" r="18.5" stroke="url(#lgA)" stroke-width="1.2" opacity=".85"/><path d="M9.5 11.5v17M19 11.5v9" stroke="#efede4" stroke-width="2.6" stroke-linecap="round"/><path d="M9.5 20h9.5" stroke="#efede4" stroke-width="2.6" stroke-linecap="round"/><path d="M30.5 13.2a8.4 8.4 0 1 0 0 13.6" stroke="url(#lgA)" stroke-width="2.6" stroke-linecap="round"/><path d="M17.6 24.4l5.2 5.2M22.8 24.4l-5.2 5.2" stroke="#f0a35e" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+      HEIST <em class="bx">×</em> COMPATIBLE APPS <small>One Growth House</small>
+    </a>
+    <div class="links" id="links">
+      <a href="#engine">The Engine</a>
+      <a href="#deathrow">Creative Proof</a>
+      <a href="#films">Films</a>
+      <a href="#fitting">Fitting Room</a>
+      <a href="#paid">Paid Proof</a>
+      <a href="#roster-reach">Artists</a>
+      <a href="#loop">Growth Loop</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="btn primary nav-cta" href="#apply">Roster Inquiry</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="links">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</nav>
+
+<header class="hero hero3" id="top">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow">One Full-Stack Artist &amp; Brand Growth House</span>
+      <h1>Fusing incredible <em class="it">creative</em> with incredible <em class="it">advertising.</em></h1>
+      <p class="lede"><strong style="color:var(--tx);font-weight:600">HEIST × COMPATIBLE APPS</strong> is one company under one roof. We conceive, direct and produce the viral creative worlds around an artist or brand, and we run the paid media engine that turns that attention into booked demand, streams, ticket sales and revenue. Creative feeds paid. Paid compounds organic. <strong style="color:var(--tx);font-weight:600">Zero handoff friction.</strong></p>
+      <div class="hero-stats" aria-label="Verified proof: Death Row AI creative and Meta paid performance">
+        <div><b>466.7M</b><span>Organic views · Death Row AI</span></div>
+        <div><b>1.81M</b><span>Paid impressions · Meta</span></div>
+        <div><b>898</b><span>Meta leads · $21.20 CPL</span></div>
+      </div>
+      <p class="hero-src">Death Row AI · @deathrow_ai on Instagram · 466,664,903 views · as of Oct 9, 2026 &nbsp;·&nbsp; Paid: verified Meta ad account telemetry</p>
+      <div class="cta">
+        <a class="btn primary" href="#engine">See the Engine</a>
+        <a class="btn" href="#films">See the Work</a>
+      </div>
+    </div>
+    <div class="stage" id="stage" aria-label="Interactive 3D-style particle visual, inspired by the Death Row AI real-time 3D centerpiece">
+      <canvas id="stageCanvas" aria-hidden="true"></canvas>
+      <div class="hud hud-tl"><span>HEIST × COMPATIBLE APPS</span><b>Fusion Core · Real-time</b></div>
+      <div class="hud hud-tr"><span id="hudCam">Cam 01 · Live</span><b id="hudClock">00:00:00:00</b></div>
+      <div class="hud hud-bl">
+        <div><span>Status</span><b id="hudStatus">IDLE</b></div>
+        <div><span>Particles</span><b id="hudParts">000,000</b></div>
+        <div><span>Energy</span><b id="hudEnergy">0.00</b></div>
+      </div>
+      <div class="hud hud-br">
+        <div><span>Rot</span><b id="hudRot">000°</b></div>
+        <div><span>Tilt</span><b id="hudTilt">+00°</b></div>
+      </div>
+      <div class="hud hud-hint" id="hudHint">Move to energize · Click to charge · Drag to turn</div>
+      <button class="stage-reset" id="stageReset" type="button" aria-label="Reset view">Front view ↺</button>
+    </div>
+  </div>
+</header>
+
+<section class="block" id="engine">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">One Entity · The Force Multiplier</span><h2>Two disciplines.<br><em class="it">One engine.</em></h2></div>
+      <p class="lede">Most artists hire a creative team and an ads team, then lose momentum in the handoff between them. HEIST × COMPATIBLE APPS is one team that owns both sides: the cultural world-building that earns attention, and the performance advertising that scales it. Together they multiply each other.</p>
+    </div>
+    <div class="fusion reveal">
+      <div class="fcore" aria-hidden="true">
+        <svg viewBox="0 0 520 420" class="fuse-svg">
+          <defs>
+            <radialGradient id="orbA" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#e2352a" stop-opacity=".55"/><stop offset="1" stop-color="#5c0d08" stop-opacity="0"/></radialGradient>
+            <radialGradient id="orbB" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f0a35e" stop-opacity=".45"/><stop offset="1" stop-color="#5c0d08" stop-opacity="0"/></radialGradient>
+            <linearGradient id="lens" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4c08a" stop-opacity=".55"/><stop offset="1" stop-color="#e2352a" stop-opacity=".25"/></linearGradient>
+          </defs>
+          <circle cx="190" cy="210" r="150" fill="url(#orbA)"/>
+          <circle cx="330" cy="210" r="150" fill="url(#orbB)"/>
+          <circle cx="190" cy="210" r="128" fill="none" stroke="rgba(239,237,228,.55)" stroke-width="1.2"/>
+          <circle cx="330" cy="210" r="128" fill="none" stroke="rgba(240,163,94,.75)" stroke-width="1.2"/>
+          <path d="M260 111.6a128 128 0 0 1 0 196.8a128 128 0 0 1 0-196.8z" fill="url(#lens)" stroke="#f0a35e" stroke-width="1"/>
+          <text x="124" y="204" text-anchor="middle" class="svg-h">CREATIVE</text>
+          <text x="124" y="228" text-anchor="middle" class="svg-s">ORGANIC</text>
+          <text x="396" y="204" text-anchor="middle" class="svg-h">PAID</text>
+          <text x="396" y="228" text-anchor="middle" class="svg-s">PERFORMANCE</text>
+          <text x="260" y="216" text-anchor="middle" class="svg-x">×</text>
+        </svg>
+      </div>
+      <div class="fcols">
+        <div class="fcol-u">
+          <div class="tag"><span class="num">01 / ORGANIC CREATIVE</span></div>
+          <h3>Worlds people want to live in</h3>
+          <ul>
+            <li><span>01</span><span>Creative direction &amp; cultural world-building</span></li>
+            <li><span>02</span><span>AI films, music videos &amp; short-form engines</span></li>
+            <li><span>03</span><span>Interactive 3D, merch &amp; Fitting Room experiences</span></li>
+            <li><span>04</span><span>Release rollouts, live &amp; tour capture</span></li>
+          </ul>
+        </div>
+        <div class="fcol-u">
+          <div class="tag"><span class="num">02 / PAID PERFORMANCE</span></div>
+          <h3>Attention turned into demand</h3>
+          <ul>
+            <li><span>01</span><span>Paid media buying &amp; performance marketing</span></li>
+            <li><span>02</span><span>Audience building from engagement &amp; streams</span></li>
+            <li><span>03</span><span>Release, presave &amp; tour-announce campaigns</span></li>
+            <li><span>04</span><span>Tracking, data &amp; reporting</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mult reveal">
+      <div><b>×</b><span>Force multiplier</span></div>
+      <p><strong>Creative feeds paid:</strong> organic winners become proven ad creative. <strong>Paid compounds organic:</strong> scaled reach brings new fans back into the artist's world. One team, one plan, one set of numbers.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block dr-intro" id="deathrow">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">The Foundation · Death Row AI</span><h2>"The first AI<br><em class="it">record label."</em></h2></div>
+      <div>
+        <p class="lede">Death Row AI is the future of record label technology and systems for AI. Built as an interactive real-time 3D experience, our creative studio directed and produced its AI films and full-length AI music videos starring Snoop Dogg for @deathrow_ai and @snoopdogg.</p>
+        <p class="lede" style="margin-top:14px">HEIST × COMPATIBLE APPS brings that creative range to artists and brands: short viral films, full-length music videos, and interactive 3D and merch worlds. We build the organic world, then put our own paid media engine behind what connects.</p>
+      </div>
+    </div>
+    <div class="dr-cards">
+      <a class="dr-card reveal" href="#films"><span class="num">01</span><h3>AI films</h3><p>Snoop Dogg like you've never seen him. Films made with AI for @deathrow_ai and posted with @snoopdogg.</p><span class="go">View the films →</span></a>
+      <a class="dr-card reveal" href="#videos"><span class="num">02</span><h3>AI music videos</h3><p>Full length music videos for Snoop Dogg, made with AI.</p><span class="go">View the videos →</span></a>
+      <a class="dr-card reveal" href="#fitting"><span class="num">03</span><h3>Interactive worlds</h3><p>Real-time 3D and the interactive "Fitting Room" merch showcase: pick a look, watch the change, shop the pieces.</p><span class="go">Try the Fitting Room →</span></a>
+    </div>
+    <div class="proof-stats reveal" style="margin-top:16px">
+      <div class="stat"><b>466,664,903</b><span>Views</span></div>
+      <div class="stat"><b>30,866,434</b><span>Likes</span></div>
+      <div class="stat"><b>315,121</b><span>Comments</span></div>
+      <div class="stat"><b>277K</b><span>Followers · 159 posts</span></div>
+    </div>
+    <p class="proof-src reveal" style="margin-bottom:0">@deathrow_ai on Instagram · As of Oct 9, 2026 · Source: deathrowai.com</p>
+  </div>
+</section>
+
+<section class="block" id="films">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">01 · AI Films · Made for @deathrow_ai</span><h2>AI films starring<br>Snoop Dogg.</h2></div>
+      <p class="lede">Short, story-driven AI films built for the feed. Select a film to feature it. This is the short-form craft HEIST brings to an artist's organic content.</p>
+    </div>
+    <div class="showcase reveal">
+      <div class="feature" id="filmFeature" aria-live="polite">
+        <div class="frame">
+          <span class="frame-tag" id="filmTag">Featured film</span>
+          <span class="frame-dur" id="filmDur">01:00</span>
+          <div class="frame-art" aria-hidden="true"><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+          <div class="frame-cap"><span class="num" id="filmIdx">03 / 07</span><h3 id="filmTitle">Iron Cuz</h3><p id="filmMeta">5,520,607 views · Jun 30, 2026</p></div>
+        </div>
+        <p class="frame-note">Film artwork and playback live on Death Row AI and @deathrow_ai. This preview lists the verified film details.</p>
+      </div>
+      <div class="picker" role="listbox" aria-label="AI films" id="filmList">
+        <button type="button" role="option" data-i="0"><span class="k">01</span><span class="t">Spider Snoop<small>Jul 24, 2026</small></span><span class="v"><b>25,343,986 views</b>00:26</span></button>
+        <button type="button" role="option" data-i="1"><span class="k">02</span><span class="t">Snoop on His MJ<small>Apr 25, 2026</small></span><span class="v"><b>5,536,473 views</b>00:15</span></button>
+        <button type="button" role="option" data-i="2" class="on" aria-selected="true"><span class="k">03</span><span class="t">Iron Cuz<small>Jun 30, 2026 · Featured film</small></span><span class="v"><b>5,520,607 views</b>01:00</span></button>
+        <button type="button" role="option" data-i="3"><span class="k">04</span><span class="t">Dogg of the Rings<small>Jul 10, 2026</small></span><span class="v"><b>2,221,302 views</b>00:44</span></button>
+        <button type="button" role="option" data-i="4"><span class="k">05</span><span class="t">10 Til Midnight<small>Apr 8, 2026</small></span><span class="v"><b>1,894,960 views</b>00:23</span></button>
+        <button type="button" role="option" data-i="5"><span class="k">06</span><span class="t">Venice Skatepark<small>New</small></span><span class="v"><b>New</b>00:15</span></button>
+        <button type="button" role="option" data-i="6"><span class="k">07</span><span class="t">Paisley Dirt Bike<small>New</small></span><span class="v"><b>New</b>00:15</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="videos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">02 · AI Music Videos · Snoop Dogg · 2025 to 2026</span><h2>Full-length<br>AI music videos.</h2></div>
+      <p class="lede">Complete AI music videos made for Snoop Dogg. Each one gives a release a flagship visual, the anchor we build a release rollout around, organically and in paid.</p>
+    </div>
+    <div class="vids">
+      <article class="vid reveal"><div class="vid-art" aria-hidden="true"><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="vid-dur">02:31</span></div><span class="num">01</span><h3>Slid Off</h3><p>Snoop Dogg · 2026 · 02:31</p></article>
+      <article class="vid reveal"><div class="vid-art" aria-hidden="true"><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="vid-dur">03:31</span></div><span class="num">02</span><h3>Sophisticated Crippin'</h3><p>Snoop Dogg · 2025 · 03:31</p></article>
+      <article class="vid reveal"><div class="vid-art" aria-hidden="true"><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="vid-dur">02:59</span></div><span class="num">03</span><h3>Stop Counting My Poccets</h3><p>Snoop Dogg · 2026 · 02:59</p></article>
+      <article class="vid reveal"><div class="vid-art" aria-hidden="true"><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="vid-dur">02:37</span></div><span class="num">04</span><h3>Long Beachin'</h3><p>Snoop Dogg, Shawn Louisiana · 2026 · 02:37</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="fitting">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">03 · Interactive Fitting Room · Artist Merch Worlds</span><h2>"Fitting Room"</h2></div>
+      <p class="lede">From Death Row AI's "Fitting Room" (New Shiznit · Snoopermarket): Snoop tries on the New Shiznit. Pick a look, watch him change into it, then shop the pieces. We build interactive 3D and commerce worlds like this for artists, so merch becomes part of the content.</p>
+    </div>
+    <div class="fit reveal">
+      <div class="fit-stage" id="fitStageX" data-look="1">
+        <canvas id="fitCanvas" aria-hidden="true"></canvas>
+        <div class="hud hud-tl"><span>Fitting Room · Preview</span><b id="fitName">Death Row Set</b></div>
+        <div class="hud hud-bl"><div><span>Look</span><b id="fitIdx">01 / 04</b></div><div><span>Pieces</span><b id="fitPieces">Zip hoodie, shorts</b></div></div>
+        <div class="fit-figure" id="fitFigure" aria-hidden="true"></div>
+      </div>
+      <div class="fit-menu" role="radiogroup" aria-label="Pick a look">
+        <button type="button" role="radio" aria-checked="true" class="on" data-look="1" data-name="Death Row Set" data-pieces="Zip hoodie, shorts"><span class="k">01</span><span class="t">Death Row Set<small>Zip hoodie, shorts</small></span></button>
+        <button type="button" role="radio" aria-checked="false" data-look="2" data-name="Doggystyle" data-pieces="Pullover hoodie"><span class="k">02</span><span class="t">Doggystyle<small>Pullover hoodie</small></span></button>
+        <button type="button" role="radio" aria-checked="false" data-look="3" data-name="Soccer Club" data-pieces="Jersey, bandana"><span class="k">03</span><span class="t">Soccer Club<small>Jersey, bandana</small></span></button>
+        <button type="button" role="radio" aria-checked="false" data-look="4" data-name="Long Beach" data-pieces="Tee, snapback"><span class="k">04</span><span class="t">Long Beach<small>Tee, snapback</small></span></button>
+        <p class="fit-note">Interactive preview of the look-switcher concept. Looks and pieces are as listed on deathrowai.com.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="paid">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Paid Performance Proof · Meta</span><h2>The media engine,<br><em class="it">measured.</em></h2></div>
+      <p class="lede">The same house that builds the creative runs the paid media. Verified Meta ad account telemetry across our campaigns.</p>
+    </div>
+    <div class="proof-stats paidgrid reveal">
+      <div class="stat"><b>$19,038.76</b><span>Meta ad spend</span></div>
+      <div class="stat"><b>1,812,187</b><span>Impressions</span></div>
+      <div class="stat"><b>48,039</b><span>Clicks · 2.65% CTR</span></div>
+      <div class="stat"><b>898</b><span>Meta leads · $21.20 avg CPL</span></div>
+      <div class="stat"><b>44</b><span>Campaigns</span></div>
+      <div class="stat flag"><b>$10.08</b><span>CPL · Biscayne Shores flagship · 306 platform leads</span></div>
+    </div>
+    <p class="proof-src reveal" style="margin-bottom:0">Source: verified OS paid media telemetry · Meta Ads</p>
+  </div>
+</section>
+
+<section class="block reach" id="roster-reach">
+  <div class="marquee" aria-label="Artist and cultural reach">
+    <div class="mq-track"><span class="mq-item star">Snoop Dogg</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Post Malone</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Tyga</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Nora En Pure</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">XXXTENTACION</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">TroyBoi</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Chris Brown</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">MGK</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Don Toliver</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">John Summit</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Eminem</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Sheck Wes</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Future</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item star">Snoop Dogg</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Post Malone</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Tyga</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Nora En Pure</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">XXXTENTACION</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">TroyBoi</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Chris Brown</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">MGK</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Don Toliver</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">John Summit</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Eminem</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Sheck Wes</span><span class="mq-x" aria-hidden="true">×</span><span class="mq-item">Future</span><span class="mq-x" aria-hidden="true">×</span></div>
+  </div>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Artist &amp; Cultural Reach</span><h2>The culture<br><em class="it">we move with.</em></h2></div>
+      <p class="lede">From the Death Row AI creative body of work starring Snoop Dogg to the artists across our music industry network, HEIST × COMPATIBLE APPS sits inside the culture it builds for: creative, touring and cultural reach, backed by a paid engine.</p>
+    </div>
+    <div class="rgrid"><article class="rcard reveal rstar"><span class="num">01</span><h3>Snoop Dogg</h3><p>Death Row AI · Creative body of work</p></article><article class="rcard reveal"><span class="num">02</span><h3>Post Malone</h3><p>Music Industry network</p></article><article class="rcard reveal"><span class="num">03</span><h3>Tyga</h3><p>Music Industry network</p></article><article class="rcard reveal"><span class="num">04</span><h3>Nora En Pure</h3><p>Music Industry network</p></article><article class="rcard reveal"><span class="num">05</span><h3>XXXTENTACION</h3><p>Music Industry network</p></article><article class="rcard reveal"><span class="num">06</span><h3>TroyBoi</h3><p>Music Industry network</p></article><article class="rcard reveal"><span class="num">07</span><h3>Chris Brown</h3><p>Music Industry network</p></article><article class="rcard reveal"><span class="num">08</span><h3>Don Toliver</h3><p>Music Industry network</p></article><article class="rcard reveal"><span class="num">09</span><h3>John Summit</h3><p>Music Industry network</p></article><article class="rcard reveal"><span class="num">10</span><h3>Eminem</h3><p>Music Industry network</p></article><article class="rcard reveal"><span class="num">11</span><h3>Sheck Wes</h3><p>Music Industry network</p></article><article class="rcard reveal"><span class="num">12</span><h3>Future</h3><p>Music Industry network</p></article><article class="rcard reveal"><span class="num">13</span><h3>MGK</h3><p>Music Industry network</p></article><article class="rcard reveal"><span class="num">14</span><h3>Emerging Roster</h3><p>Upcoming artists · Compatible LA &amp; Music Network</p></article></div>
+    <p class="proof-src reveal" style="margin-bottom:0">Snoop Dogg · Death Row AI creative body of work · Other names: artists in our Music Industry network</p>
+  </div>
+</section>
+
+<section class="block" id="creative">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Organic Content Pillars</span><h2>What we make.</h2></div>
+      <p class="lede">Every piece is planned as part of the artist's world, not a one-off post. We direct it, we shoot it, and we produce it, from the first concept to the final cut.</p>
+    </div>
+    <div class="pillars">
+      <article class="card reveal"><div class="top"><span class="num">01</span><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></span></div><h3>Creative Direction</h3><p>A clear creative point of view for each era, release and campaign, so every piece of content sounds and looks like the same artist.</p></article>
+      <article class="card reveal"><div class="top"><span class="num">02</span><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15l5-5 4 4 3-3 6 6"/></svg></span></div><h3>Visual Identity &amp; World-Building</h3><p>The look, palette, styling and recurring visual language that turn a feed into a world fans recognize instantly.</p></article>
+      <article class="card reveal"><div class="top"><span class="num">03</span><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 9.5l4 2.5-4 2.5z"/></svg></span></div><h3>Short-Form Organic Engines</h3><p>Repeatable formats for Reels, TikTok and Shorts, planned and produced on a steady rhythm so the artist stays in front of fans between releases.</p></article>
+      <article class="card reveal"><div class="top"><span class="num">04</span><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3a9 9 0 0 1 9 9"/></svg></span></div><h3>Release Rollout Campaigns</h3><p>Teasers, announcement moments, release-day content and the follow-through after, mapped to the release calendar.</p></article>
+      <article class="card reveal"><div class="top"><span class="num">05</span><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span></div><h3>Live, Tour &amp; Behind the Scenes</h3><p>We shoot the shows, the rehearsals, the studio and the road, and turn them into content that carries the energy of the live experience online.</p></article>
+      <article class="card reveal"><div class="top"><span class="num">06</span><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M17 9a4 4 0 0 1 0 6M19.5 6.5a8 8 0 0 1 0 11"/></svg></span></div><h3>Ad-Ready Creative Cuts</h3><p>Hooks, cutdowns and variations prepared for paid media, so our paid media team can put spend behind the creative that already connects organically, with no handoff.</p></article>
+    </div>
+    <p class="voice reveal">We direct it. We shoot it. We produce it. We scale it.</p>
+    <p class="tagline-echo reveal">Fusing incredible creative with <em class="it">incredible advertising.</em></p>
+  </div>
+</section>
+
+<section class="block" id="loop">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">How It Works · Under One Roof</span><h2 class="funnel-title">The Growth Loop <span class="badge">Creative + Paid</span></h2></div>
+      <p class="lede">One unified loop owned by one team, from the first concept to scaled demand. Every step hands straight to the next inside the same house, so nothing gets lost between creative and media.</p>
+    </div>
+    <div class="loopdiag reveal" aria-label="Unified creative and paid media growth loop">
+      <div class="lnode org"><span class="n">01</span><b>Conceive &amp; Direct</b><small>Era, story, look</small></div>
+      <div class="lnode org"><span class="n">02</span><b>Produce &amp; Release</b><small>Films, videos, worlds</small></div>
+      <div class="lnode org"><span class="n">03</span><b>Organic Signal</b><small>Find the winning hooks</small></div>
+      <div class="lnode paid"><span class="n">04</span><b>Paid Scale</b><small>Put spend behind winners</small></div>
+      <div class="lnode paid"><span class="n">05</span><b>Booked Demand</b><small>Streams, tickets, revenue</small></div>
+      <div class="lnode back"><span class="n">↺</span><b>Compound</b><small>New fans feed the next era</small></div>
+    </div>
+    <div class="steps loopsteps">
+      <div class="step reveal"><div class="n">01</div><div class="own">Creative</div><h3>Concept &amp; Creative Direction</h3><p>We define the era, the story and the look, and plan content and media around the release and touring calendar together.</p><span class="arrow" aria-hidden="true"></span></div>
+      <div class="step reveal"><div class="n">02</div><div class="own">Creative</div><h3>Production &amp; Organic Rollout</h3><p>We shoot it and produce it, then roll it out organically across the artist's channels.</p><span class="arrow" aria-hidden="true"></span></div>
+      <div class="step reveal"><div class="n">03</div><div class="own">Creative → Paid</div><h3>Winning Hooks &amp; Cuts</h3><p>We watch what fans respond to organically and shape the strongest hooks into ad-ready cuts, in the same room.</p><span class="arrow" aria-hidden="true"></span></div>
+      <div class="step reveal"><div class="n">04</div><div class="own">Paid</div><h3>Paid Amplification</h3><p>Our paid media team puts spend behind the proven creative to reach new listeners, fans and buyers.</p><span class="arrow" aria-hidden="true"></span></div>
+      <div class="step reveal"><div class="n">05</div><div class="own">One Team</div><h3>Compounding Growth</h3><p>A growing fanbase, more streams and more demand for shows and tickets, feeding the next cycle of creative.</p></div>
+    </div>
+    <div class="loop reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.7L4 15.5M4 20v-4.5h4.5"/></svg>
+      <span>The loop repeats with every release, tour and era. Because creative and paid sit under one roof, what the audience responds to shapes the next round of both, immediately.</span>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap faq">
+    <div class="reveal"><span class="eyebrow">Asked &amp; Answered</span><h2 style="margin-top:20px">Common<br>questions.</h2></div>
+    <div class="reveal">
+      <details open><summary>What is HEIST × COMPATIBLE APPS?</summary><p>One full-stack artist and brand growth house. We conceive, direct and produce the viral creative worlds, and we run the paid media engine that turns attention into booked demand, streams, ticket sales and revenue. Fusing incredible creative with incredible advertising.</p></details>
+      <details><summary>Why does having both under one roof matter?</summary><p>It is a force multiplier. Creative feeds paid, because organic winners become proven ad creative. Paid compounds organic, because scaled reach brings new fans back into the artist's world. And with one team owning both, there is zero handoff friction.</p></details>
+      <details><summary>What is the Growth Loop?</summary><p>Our end-to-end model: conceive and direct, produce and release organically, find the winning hooks, scale them with paid media, turn attention into booked demand, and feed the results into the next era.</p></details>
+      <details><summary>What creative is the work built on?</summary><p>The Death Row AI creative body of work: 7 AI films and 4 full-length Snoop Dogg AI music videos, plus an interactive real-time 3D centerpiece and the 4-look Fitting Room, with 466,664,903 views on @deathrow_ai as of Oct 9, 2026.</p></details>
+      <details><summary>Who produces the content and runs the ads?</summary><p>We do, as one team. We direct it, shoot it, produce it and scale it.</p></details>
+      <details><summary>How do we start?</summary><p>Send a roster inquiry below with where the artist or brand is now and what is coming up. We review every inquiry and follow up directly.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="block closing" id="closing">
+  <div class="wrap reveal">
+    <span class="eyebrow">One Company · One Roof</span>
+    <h2 class="closing-h">Fusing incredible <em class="it">creative</em><br>with incredible <em class="it">advertising.</em></h2>
+    <p class="lede">Organic creative that builds the world. Paid advertising that scales it. One unified team, a true force multiplier for artists and brands.</p>
+    <div class="cta"><a class="btn primary" href="#apply">Start a Roster Inquiry</a></div>
+  </div>
+</section>
+
+<section class="block" id="apply" style="border-bottom:0">
+  <div class="wrap apply">
+    <div class="aside reveal">
+      <span class="eyebrow">Roster Inquiry</span>
+      <h2 style="margin-top:20px">Bring your<br>next era to <em class="it">HEIST × COMPATIBLE APPS.</em></h2>
+      <p class="lede" style="margin-top:22px">Tell us about the artist, what is coming up and where the content stands today. We will review it and come back with how one team owning both creative and paid could fit.</p>
+      <ul>
+        <li><span>01</span><span>Share the artist, links and upcoming releases or dates.</span></li>
+        <li><span>02</span><span>We review the current content and creative direction.</span></li>
+        <li><span>03</span><span>We map one plan across organic creative and paid media, under one roof.</span></li>
+      </ul>
+    </div>
+    <form class="roster reveal" id="rosterForm" novalidate>
+      <div class="fields">
+        <div class="field"><label for="artist">Artist / project name</label><input id="artist" name="artist" autocomplete="organization" required><span class="err">Please add the artist name.</span></div>
+        <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name"></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><span class="err">Please add a valid email.</span></div>
+        <div class="field"><label for="links2">Links (socials, music)</label><input id="links2" name="links" placeholder="Instagram, TikTok, Spotify…"></div>
+        <div class="field full"><label for="artistStage">Where is the artist right now?</label>
+          <select id="artistStage" name="stage">
+            <option value="">Select one</option>
+            <option>Building an audience</option>
+            <option>Preparing a release</option>
+            <option>Release out now</option>
+            <option>Touring or announcing a tour</option>
+            <option>Label or management representing an artist</option>
+          </select>
+        </div>
+        <div class="field full"><label>What are you looking for?</label>
+          <div class="checks">
+            <label><input type="checkbox" name="need" value="Creative direction"> Creative direction</label>
+            <label><input type="checkbox" name="need" value="Organic short-form content"> Organic short-form</label>
+            <label><input type="checkbox" name="need" value="Release rollout"> Release rollout</label>
+            <label><input type="checkbox" name="need" value="Live / tour capture"> Live / tour capture</label>
+            <label><input type="checkbox" name="need" value="Paid performance advertising"> Paid performance advertising</label>
+            <label><input type="checkbox" name="need" value="Full Growth Loop (creative + paid)"> Full Growth Loop (creative + paid)</label>
+          </div>
+        </div>
+        <div class="field full"><label for="notes">Anything else we should know?</label><textarea id="notes" name="notes" placeholder="Upcoming releases, dates, goals…"></textarea></div>
+      </div>
+      <div class="form-foot">
+        <span class="note">Preview only: this form does not send anywhere. Your application is prepared on this page for review.</span>
+        <button class="btn primary" type="submit">Prepare Inquiry</button>
+      </div>
+      <div class="summary" id="summary" role="status" aria-live="polite">
+        <h4>Inquiry prepared</h4>
+        <p>Nothing was sent. This is a local preview of the roster inquiry.</p>
+        <pre id="summaryText"></pre>
+        <button class="btn" type="button" id="copyBtn">Copy Inquiry</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="block founders" id="founders">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Founders</span><h2>The faces<br>of <em class="it">HEIST × COMPATIBLE APPS.</em></h2></div>
+      <p class="lede">HEIST × COMPATIBLE APPS is founded and led by Ketan Rahangdale and James Thomas.</p>
+    </div>
+    <div class="fgrid">
+      <article class="fcard reveal">
+        <div class="fphoto"><span class="fnum">01</span><div class="fph" role="img" aria-label="Portrait frame for Ketan Rahangdale, photo to be added"><span class="mono">KR</span><span class="drop">Portrait · photo drop-in</span></div></div>
+        <div class="fbody"><div class="ftext"><h3>Ketan Rahangdale</h3><div class="frole">Founder</div></div><span class="fidx">H×C / 01</span></div>
+      </article>
+      <article class="fcard reveal">
+        <div class="fphoto"><span class="fnum">02</span><img src="images/james-thomas-portrait.jpg" alt="James Thomas" loading="lazy" width="846" height="1128"></div>
+        <div class="fbody"><div class="ftext"><h3>James Thomas</h3><div class="frole">Founder</div></div><span class="fidx">H×C / 02</span></div>
+      </article>
+    </div>
+    <div class="fpartner reveal"><span>HEIST × COMPATIBLE APPS · <b>One Growth House</b></span><span>Fusing incredible creative with incredible advertising.</span></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark emblem" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><defs><linearGradient id="lgB" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#f4c08a"/><stop offset=".5" stop-color="#e2352a"/><stop offset="1" stop-color="#b3261e"/></linearGradient></defs><circle cx="20" cy="20" r="18.5" stroke="url(#lgB)" stroke-width="1.2" opacity=".85"/><path d="M9.5 11.5v17M19 11.5v9" stroke="#efede4" stroke-width="2.6" stroke-linecap="round"/><path d="M9.5 20h9.5" stroke="#efede4" stroke-width="2.6" stroke-linecap="round"/><path d="M30.5 13.2a8.4 8.4 0 1 0 0 13.6" stroke="url(#lgB)" stroke-width="2.6" stroke-linecap="round"/><path d="M17.6 24.4l5.2 5.2M22.8 24.4l-5.2 5.2" stroke="#f0a35e" stroke-width="1.8" stroke-linecap="round"/></svg></span>HEIST <em class="bx">×</em> COMPATIBLE APPS</a>
+    <div class="fl"><a href="#engine">The Engine</a><a href="#deathrow">Creative Proof</a><a href="#paid">Paid Proof</a><a href="#roster-reach">Artists</a><a href="#loop">Growth Loop</a><a href="#founders">Founders</a><a href="#apply">Inquiry</a></div>
+    <div class="fine">© 2026 HEIST × COMPATIBLE APPS · One full-stack artist &amp; brand growth house · Creative foundation: Death Row AI · Local preview, not published</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var t=document.getElementById('menuToggle'),l=document.getElementById('links');
+  t.addEventListener('click',function(){var o=l.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');});
+  l.addEventListener('click',function(e){if(e.target.tagName==='A'){l.classList.remove('open');t.setAttribute('aria-expanded','false');}});
+
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12});
+    els.forEach(function(el){io.observe(el);});
+  }else{els.forEach(function(el){el.classList.add('in');});}
+
+  var f=document.getElementById('rosterForm'),sum=document.getElementById('summary'),txt=document.getElementById('summaryText');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var artist=f.artist,email=f.email,ok=true;
+    [artist,email].forEach(function(i){i.parentNode.classList.remove('invalid');});
+    if(!artist.value.trim()){artist.parentNode.classList.add('invalid');ok=false;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())){email.parentNode.classList.add('invalid');ok=false;}
+    if(!ok){sum.classList.remove('show');return;}
+    var needs=Array.prototype.map.call(f.querySelectorAll('input[name=need]:checked'),function(c){return c.value;});
+    var lines=['HEIST × COMPATIBLE APPS ROSTER INQUIRY','Artist: '+artist.value.trim()];
+    if(f.name.value.trim())lines.push('Contact: '+f.name.value.trim());
+    lines.push('Email: '+email.value.trim());
+    if(f.links.value.trim())lines.push('Links: '+f.links.value.trim());
+    if(f.stage.value)lines.push('Stage: '+f.stage.value);
+    if(needs.length)lines.push('Looking for: '+needs.join(', '));
+    if(f.notes.value.trim())lines.push('Notes: '+f.notes.value.trim());
+    txt.textContent=lines.join('\n');
+    sum.classList.add('show');
+  });
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var b=this,done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy Inquiry';},1600);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt.textContent).then(done,function(){});}
+    else{var r=document.createRange();r.selectNodeContents(txt);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');done();}catch(e){}}
+  });
+})();
+
+  /* ---- Hero particle centerpiece (local canvas, inspired by Death Row AI real-time 3D) ---- */
+  (function(){
+    var stage=document.getElementById('stage'),cv=document.getElementById('stageCanvas');
+    if(!stage||!cv)return;
+    var ctx=cv.getContext('2d'),reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var W=0,H=0,DPR=Math.min(window.devicePixelRatio||1,2);
+    function size(){var r=stage.getBoundingClientRect();W=r.width;H=r.height;cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);ctx.setTransform(DPR,0,0,DPR,0,0);}
+    size();window.addEventListener('resize',size);
+    // point cloud: abstract throne/chair of light (seat, back, posts, arms) + orbit dust
+    var P=[],N=1500;
+    function add(x,y,z,k){P.push({x:x,y:y,z:z,k:k||0,ph:Math.random()*6.283});}
+    function rnd(a,b){return a+Math.random()*(b-a);}
+    for(var i=0;i<N;i++){
+      var r=Math.random();
+      if(r<.30){add(rnd(-.55,.55),rnd(-1.35,-.05),rnd(-.08,.08));}            // back
+      else if(r<.46){add(rnd(-.6,.6),rnd(-.06,.02),rnd(-.55,.5));}           // seat
+      else if(r<.66){var s=Math.random()<.5?-1:1;add(s*rnd(.5,.58)+rnd(-.03,.03),rnd(-1.55,.75),rnd(-.55,.5)<0?-.5:.48);} // posts/legs
+      else if(r<.78){var s2=Math.random()<.5?-1:1;add(s2*.58,rnd(-.42,-.36),rnd(-.5,.5));}  // arms
+      else if(r<.86){add(rnd(-.55,.55),rnd(.7,.78),rnd(-.5,.5));}            // base
+      else {var a=Math.random()*6.283,rr=rnd(1.05,1.75);add(Math.cos(a)*rr,rnd(-1.6,1.1),Math.sin(a)*rr,1);} // orbit dust
+    }
+    var pad=function(n,l){n=String(Math.floor(n));while(n.length<l)n='0'+n;return n;};
+    var el=function(id){return document.getElementById(id);};
+    el('hudParts').textContent=pad(P.length,6).replace(/(\d{3})$/,',$1');
+    var rotY=0,rotX=0.05,tRotY=0,tRotX=0.05,energy=0,tEnergy=0,charge=0,auto=0;
+    var drag=false,lx=0,ly=0,moved=false;
+    stage.addEventListener('pointermove',function(e){
+      var r=stage.getBoundingClientRect(),nx=(e.clientX-r.left)/r.width-.5,ny=(e.clientY-r.top)/r.height-.5;
+      if(drag){tRotY+=(e.clientX-lx)*.008;tRotX=Math.max(-.6,Math.min(.6,tRotX+(e.clientY-ly)*.006));lx=e.clientX;ly=e.clientY;moved=true;}
+      else{tRotY=auto+nx*.9;tRotX=0.05+ny*.5;}
+      tEnergy=Math.min(1,.25+Math.hypot(nx,ny)*1.2);
+    });
+    stage.addEventListener('pointerleave',function(){tEnergy=0;if(!drag){tRotX=0.05;}});
+    stage.addEventListener('pointerdown',function(e){drag=true;moved=false;lx=e.clientX;ly=e.clientY;stage.classList.add('drag');try{stage.setPointerCapture(e.pointerId);}catch(_){}});
+    stage.addEventListener('pointerup',function(){drag=false;stage.classList.remove('drag');if(!moved){charge=1;}auto=tRotY;});
+    stage.addEventListener('pointercancel',function(){drag=false;stage.classList.remove('drag');});
+    el('stageReset').addEventListener('click',function(){tRotY=0;auto=0;tRotX=0.05;});
+    var start=performance.now(),visible=true,frames=0;
+    if('IntersectionObserver' in window){new IntersectionObserver(function(en){visible=en[0].isIntersecting;}).observe(stage);}
+    function draw(now){
+      requestAnimationFrame(draw);
+      if(!visible)return;
+      var t=(now-start)/1000;
+      if(!reduce&&!drag){auto+=0.0022;if(tEnergy===0)tRotY=auto;}
+      rotY+=(tRotY-rotY)*.06;rotX+=(tRotX-rotX)*.06;
+      charge*=.965;energy+=(Math.max(tEnergy,charge)-energy)*.08;
+      ctx.clearRect(0,0,W,H);
+      var cx=W/2,cy=H/2+H*.04,S=Math.min(W,H)*.27,f=3.2;
+      var cy0=Math.cos(rotY),sy0=Math.sin(rotY),cx0=Math.cos(rotX),sx0=Math.sin(rotX);
+      var pts=[];
+      for(var i=0;i<P.length;i++){
+        var p=P[i],x=p.x*cy0+p.z*sy0,z=-p.x*sy0+p.z*cy0,y=p.y*cx0-z*sx0;z=p.y*sx0+z*cx0;
+        if(charge>0.02){var j=charge*.12;x+=Math.sin(t*30+p.ph)*j;y+=Math.cos(t*27+p.ph)*j;}
+        var breathe=reduce?0:Math.sin(t*1.2+p.ph)*.006;y+=breathe;
+        var sc=f/(f+z);pts.push([cx+x*S*sc,cy+y*S*sc,sc,z,p.k]);
+      }
+      pts.sort(function(a,b){return b[3]-a[3];});
+      ctx.globalCompositeOperation='lighter';
+      for(var q=0;q<pts.length;q++){
+        var o=pts[q],depth=Math.max(0,Math.min(1,(o[2]-.75)/.5));
+        var alpha=(o[4]?.18:.42)+depth*.35+energy*.25;
+        var rad=(o[4]?.9:1.25)*o[2]*(1+energy*.35);
+        ctx.beginPath();ctx.arc(o[0],o[1],rad,0,6.283);
+        ctx.fillStyle=o[4]?'rgba(172,177,187,'+alpha*.62+')':'rgba('+(53+Math.round(energy*80))+','+(106+Math.round(energy*73))+','+255+','+Math.min(1,alpha)+')';
+        ctx.fill();
+      }
+      // floor ring
+      ctx.globalCompositeOperation='source-over';
+      ctx.beginPath();ctx.ellipse(cx,cy+S*.95,S*1.25,S*.22,0,0,6.283);ctx.strokeStyle='rgba(226,53,42,'+(0.22+energy*.35)+')';ctx.lineWidth=1;ctx.stroke();
+      if((frames++%3)===0){
+        var deg=((rotY*180/Math.PI)%360+360)%360,tilt=rotX*180/Math.PI;
+        el('hudRot').textContent=pad(deg,3)+'°';
+        el('hudTilt').textContent=(tilt>=0?'+':'−')+pad(Math.abs(tilt),2)+'°';
+        el('hudEnergy').textContent=energy.toFixed(2);
+        el('hudStatus').textContent=charge>.08?'CHARGED':(energy>.3?'ACTIVE':'IDLE');
+        var ff=Math.floor(t*24)%24,ss=Math.floor(t)%60,mm=Math.floor(t/60)%60,hh=Math.floor(t/3600);
+        el('hudClock').textContent=pad(hh,2)+':'+pad(mm,2)+':'+pad(ss,2)+':'+pad(ff,2);
+      }
+    }
+    requestAnimationFrame(draw);
+  })();
+
+  /* ---- 01 AI films selector ---- */
+  (function(){
+    var films=[
+      {t:'Spider Snoop',d:'00:26',m:'25,343,986 views · Jul 24, 2026'},
+      {t:'Snoop on His MJ',d:'00:15',m:'5,536,473 views · Apr 25, 2026'},
+      {t:'Iron Cuz',d:'01:00',m:'5,520,607 views · Jun 30, 2026',f:true},
+      {t:'Dogg of the Rings',d:'00:44',m:'2,221,302 views · Jul 10, 2026'},
+      {t:'10 Til Midnight',d:'00:23',m:'1,894,960 views · Apr 8, 2026'},
+      {t:'Venice Skatepark',d:'00:15',m:'New'},
+      {t:'Paisley Dirt Bike',d:'00:15',m:'New'}
+    ];
+    var list=document.getElementById('filmList');if(!list)return;
+    var btns=list.querySelectorAll('button');
+    function sel(i){
+      var f=films[i];
+      btns.forEach(function(b,j){b.classList.toggle('on',j===i);b.setAttribute('aria-selected',j===i?'true':'false');});
+      document.getElementById('filmTitle').textContent=f.t;
+      document.getElementById('filmDur').textContent=f.d;
+      document.getElementById('filmMeta').textContent=f.m;
+      document.getElementById('filmIdx').textContent=('0'+(i+1))+' / 07';
+      document.getElementById('filmTag').textContent=f.f?'Featured film':'AI film';
+    }
+    btns.forEach(function(b,j){b.setAttribute('aria-selected',j===2?'true':'false');b.addEventListener('click',function(){sel(j);});
+      b.addEventListener('keydown',function(e){if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();var n=(j+(e.key==='ArrowDown'?1:btns.length-1))%btns.length;btns[n].focus();sel(n);}});});
+  })();
+
+  /* ---- 03 Fitting Room look switcher ---- */
+  (function(){
+    var st=document.getElementById("fitStageX"),cv=document.getElementById('fitCanvas');if(!st||!cv)return;
+    var ctx=cv.getContext('2d'),DPR=Math.min(window.devicePixelRatio||1,2),W=0,H=0;
+    function size(){var r=st.getBoundingClientRect();W=r.width;H=r.height;cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);ctx.setTransform(DPR,0,0,DPR,0,0);}
+    size();window.addEventListener('resize',size);
+    var looks={
+      1:{top:'#0c1230',trim:'#e2352a',bottom:'#070a1c',hood:true,zip:true,band:false,cap:false},
+      2:{top:'#121b48',trim:'#f0a35e',bottom:'#090d22',hood:true,zip:false,band:false,cap:false},
+      3:{top:'#1f3a33',trim:'#efe9dc',bottom:'#1f2023',hood:false,zip:false,band:true,cap:false},
+      4:{top:'#3b3d44',trim:'#b3ad9f',bottom:'#26272b',hood:false,zip:false,band:false,cap:true}
+    };
+    var cur=1,prev=1,mix=1,t0=0,vis=true;
+    if('IntersectionObserver' in window){new IntersectionObserver(function(e){vis=e[0].isIntersecting;}).observe(st);}
+    function hex(c){return [parseInt(c.slice(1,3),16),parseInt(c.slice(3,5),16),parseInt(c.slice(5,7),16)];}
+    function lerpC(a,b,m){var A=hex(a),B=hex(b);return 'rgb('+A.map(function(v,i){return Math.round(v+(B[i]-v)*m);}).join(',')+')';}
+    function figure(L,m,alpha){
+      var cx=W/2,base=H*.86,u=Math.min(W,H)/10;
+      ctx.save();ctx.globalAlpha=alpha;
+      // legs / bottom
+      ctx.fillStyle=L.bottom;
+      ctx.beginPath();ctx.roundRect(cx-1.25*u,base-3.3*u,1.05*u,3.3*u,.25*u);ctx.roundRect(cx+.2*u,base-3.3*u,1.05*u,3.3*u,.25*u);ctx.fill();
+      // torso
+      ctx.fillStyle=L.top;
+      ctx.beginPath();ctx.roundRect(cx-1.7*u,base-6.3*u,3.4*u,3.2*u,.45*u);ctx.fill();
+      // sleeves
+      ctx.beginPath();ctx.roundRect(cx-2.55*u,base-6.15*u,.85*u,2.9*u,.4*u);ctx.roundRect(cx+1.7*u,base-6.15*u,.85*u,2.9*u,.4*u);ctx.fill();
+      if(L.zip){ctx.strokeStyle=L.trim;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(cx,base-6.2*u);ctx.lineTo(cx,base-3.2*u);ctx.stroke();}
+      else{ctx.fillStyle=L.trim;ctx.fillRect(cx-1.7*u,base-3.45*u,3.4*u,.12*u);}
+      // hood / collar
+      if(L.hood){ctx.fillStyle=L.top;ctx.beginPath();ctx.arc(cx,base-6.35*u,1.15*u,Math.PI,0);ctx.fill();ctx.strokeStyle=L.trim;ctx.lineWidth=1.5;ctx.stroke();}
+      // head
+      ctx.fillStyle='#f0a35e';ctx.beginPath();ctx.arc(cx,base-7.05*u,.72*u,0,6.283);ctx.fill();
+      if(L.band){ctx.fillStyle=L.trim;ctx.fillRect(cx-.74*u,base-7.35*u,1.48*u,.22*u);}
+      if(L.cap){ctx.fillStyle='#1a1b1e';ctx.beginPath();ctx.arc(cx,base-7.2*u,.78*u,Math.PI,0);ctx.fill();ctx.fillRect(cx-.1*u,base-7.25*u,1.25*u,.16*u);ctx.strokeStyle=L.trim;ctx.lineWidth=1;ctx.stroke();}
+      ctx.restore();
+    }
+    function draw(now){
+      requestAnimationFrame(draw);if(!vis)return;
+      ctx.clearRect(0,0,W,H);
+      var cx=W/2,cy=H/2;
+      // rotating wire rings for 3D feel
+      var t=now/1000;
+      for(var k=0;k<3;k++){ctx.beginPath();ctx.ellipse(cx,H*.86,Math.min(W,H)*(.22+k*.07),Math.min(W,H)*(.05+k*.016),0,0,6.283);ctx.strokeStyle='rgba(226,53,42,'+(0.26-k*.06)+')';ctx.stroke();}
+      ctx.save();ctx.translate(cx,cy);ctx.rotate(t*.08);
+      for(var j=0;j<48;j++){var a=j/48*6.283,R=Math.min(W,H)*.42;ctx.fillStyle='rgba(240,163,94,'+(j%4===0?.34:.12)+')';ctx.fillRect(Math.cos(a)*R,Math.sin(a)*R*.92,1.4,1.4);}
+      ctx.restore();
+      mix=Math.min(1,mix+.06);
+      var A=looks[prev],B=looks[cur];
+      var L={top:lerpC(A.top,B.top,mix),trim:lerpC(A.trim,B.trim,mix),bottom:lerpC(A.bottom,B.bottom,mix),hood:mix<.5?A.hood:B.hood,zip:mix<.5?A.zip:B.zip,band:mix<.5?A.band:B.band,cap:mix<.5?A.cap:B.cap};
+      figure(L,mix,1);
+    }
+    requestAnimationFrame(draw);
+    var btns=document.querySelectorAll('.fit-menu button');
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var n=+b.dataset.look;if(n===cur)return;
+      prev=cur;cur=n;mix=0;st.dataset.look=n;
+      btns.forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-checked',on?'true':'false');});
+      document.getElementById('fitName').textContent=b.dataset.name;
+      document.getElementById('fitPieces').textContent=b.dataset.pieces;
+      document.getElementById('fitIdx').textContent='0'+n+' / 04';
+    });});
+  })();
+</script>
+<script>
+  /* ---- cobalt radial hover spotlights on bento cells ---- */
+  (function(){
+    var sel='.stat,.dr-card,.card,.step,.rcard,.lnode,.vid,.fcol-u,.picker button,.fit-menu button';
+    document.querySelectorAll(sel).forEach(function(el){
+      el.classList.add('spot');
+      el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px');});
+    });
+  })();
+</script>
+<div id="hx-ver" style="position:fixed;right:10px;bottom:8px;z-index:9999;font:500 10px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;color:rgba(239,237,228,.38);pointer-events:none">v1.1 · Dec 21, 2026</div></body>
+</html>
